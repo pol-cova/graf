@@ -13,4 +13,4 @@ name = "graf_ffi"
 
 [dependencies]
 graf-core = { path = "../graf-core" }
-uniffi = "0.32.2"
+uniffi = "0.33.0"
